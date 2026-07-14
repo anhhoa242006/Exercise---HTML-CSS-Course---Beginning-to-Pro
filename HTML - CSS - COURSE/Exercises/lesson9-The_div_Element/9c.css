@@ -1,0 +1,10 @@
+.wrapping {
+    border: 1px solid rgb(150, 150, 150);
+    width: 300px;
+    padding-left: 20px;
+    padding-bottom: 20px;
+}
+
+.question {
+    font-family: Arial;
+}

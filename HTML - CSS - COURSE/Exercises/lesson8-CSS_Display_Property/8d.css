@@ -1,0 +1,48 @@
+.first-name,
+.last-name {
+    width: 100px;
+    color: rgb(210, 208, 208);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-color: rgb(210, 208, 208);
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.email {
+    display: block;
+    color: rgb(210, 208, 208);
+    border-color: rgb(210, 208, 208);
+    margin-top: 0;
+    margin-bottom: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    width: 235px;
+    border-width: 1px;
+    border-style: solid;
+    border-radius: 6px;
+}
+
+.sign-up {
+    background-color: rgb(32, 109, 243);
+    color: white;
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    width: 265px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.15s, color 0.15s;
+}
+
+.sign-up:hover {
+    background-color:rgb(16, 73, 173);
+}
